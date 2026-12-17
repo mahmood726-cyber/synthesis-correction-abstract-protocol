@@ -1,0 +1,41 @@
+notice_pmcid,judged_by,real_result_change,reason_if_not
+10017815,AI (drafter),yes,
+10289155,AI (drafter),yes,
+10997407,AI (drafter),yes,
+11140725,AI (drafter),yes,
+11321497,AI (drafter),yes,
+11499456,AI (drafter),yes,
+12331527,AI (drafter),yes,
+12505287,AI (drafter),yes,
+4263357,AI (drafter),yes,
+4714000,AI (drafter),yes,
+5317240,AI (drafter),yes,
+5328142,AI (drafter),yes,
+6284124,AI (drafter),yes,
+6306715,AI (drafter),yes,
+6928468,AI (drafter),yes,
+7556996,AI (drafter),yes,
+7834866,AI (drafter),yes,
+8785241,AI (drafter),yes,
+9064495,AI (drafter),yes,
+9179958,AI (drafter),yes,
+9432997,AI (drafter),yes,
+9508893,AI (drafter),yes,
+9775870,AI (drafter),yes,
+10519243,AI (drafter),no,cell line name
+11068004,AI (drafter),no,protein name
+11377869,AI (drafter),no,variant identifier
+11896195,AI (drafter),no,alignment artefact
+11912827,AI (drafter),no,syndrome code
+12095079,AI (drafter),no,structure identifier
+12806107,AI (drafter),no,reference number
+4146245,AI (drafter),no,affiliation number
+4520388,AI (drafter),no,accession number
+6927184,AI (drafter),no,software version
+7733950,AI (drafter),no,mutation name
+8104078,AI (drafter),no,affiliation number
+8364827,AI (drafter),no,approval number
+8555640,AI (drafter),no,reference number
+9027510,AI (drafter),no,reference number
+9297102,AI (drafter),no,approval number
+9399939,AI (drafter),no,affiliation number

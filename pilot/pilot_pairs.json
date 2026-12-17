@@ -1,0 +1,3173 @@
+[
+ {
+  "pmcid": "10066894",
+  "old": "6311",
+  "new": "6113",
+  "left": [
+   "of"
+  ],
+  "right": [
+   "patients"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 290
+ },
+ {
+  "pmcid": "10066894",
+  "old": "37.1",
+  "new": "37.2",
+  "left": [
+   "and"
+  ],
+  "right": [
+   "%",
+   "had",
+   "asthma"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 397
+ },
+ {
+  "pmcid": "10066894",
+  "old": "6311",
+  "new": "6113",
+  "left": [
+   "a",
+   "total",
+   "of"
+  ],
+  "right": [
+   "eligible",
+   "patients"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 502
+ },
+ {
+  "pmcid": "10066894",
+  "old": "37.1",
+  "new": "37.2",
+  "left": [],
+  "right": [
+   "%",
+   "of",
+   "patients"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 677
+ },
+ {
+  "pmcid": "10066894",
+  "old": "15174",
+  "new": "15361",
+  "left": [
+   "were",
+   "$"
+  ],
+  "right": [
+   "(",
+   "10,998",
+   ")",
+   "for",
+   "first"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1052
+ },
+ {
+  "pmcid": "10066894",
+  "old": "10998",
+  "new": "11133",
+  "left": [
+   "were",
+   "$",
+   "15,174",
+   "("
+  ],
+  "right": [
+   ")",
+   "for",
+   "first",
+   "surgery",
+   "and"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1052
+ },
+ {
+  "pmcid": "10066894",
+  "old": "15511",
+  "new": "15703",
+  "left": [
+   "for",
+   "first",
+   "surgery",
+   "and",
+   "$"
+  ],
+  "right": [
+   "(",
+   "16,767",
+   ")",
+   "for",
+   "repeat"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1052
+ },
+ {
+  "pmcid": "10066894",
+  "old": "16767",
+  "new": "16974",
+  "left": [
+   "surgery",
+   "and",
+   "$",
+   "15,511",
+   "("
+  ],
+  "right": [
+   ")",
+   "for",
+   "repeat",
+   "surgery"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1052
+ },
+ {
+  "pmcid": "10066894",
+  "old": "2.0",
+  "new": "1.9",
+  "left": [
+   "and",
+   "14",
+   "/",
+   "719",
+   "("
+  ],
+  "right": [
+   "%",
+   ")",
+   "with",
+   "repeat",
+   "surgery"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1288
+ },
+ {
+  "pmcid": "10066894",
+  "old": "2.0",
+  "new": "1.9",
+  "left": [
+   "patients",
+   "receiving",
+   "revision",
+   "surgery",
+   "["
+  ],
+  "right": [
+   "%",
+   "]"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1856
+ },
+ {
+  "pmcid": "10111483",
+  "old": "2",
+  "new": "1",
+  "left": [
+   "cimt",
+   "were",
+   "determined",
+   "using",
+   "a"
+  ],
+  "right": [
+   "-",
+   "stage",
+   "individual",
+   "participant",
+   "data"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 577
+ },
+ {
+  "pmcid": "10134881",
+  "old": "3.7",
+  "new": "3",
+  "left": [
+   "approximately"
+  ],
+  "right": [
+   "%"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1519
+ },
+ {
+  "pmcid": "10134881",
+  "old": "2",
+  "new": "0.2",
+  "left": [
+   "about"
+  ],
+  "right": [
+   "%"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 2986
+ },
+ {
+  "pmcid": "10134881",
+  "old": "14.3",
+  "new": "0.6",
+  "left": [
+   "(",
+   "average"
+  ],
+  "right": [
+   "nm",
+   ")",
+   "than",
+   "the",
+   "npsg"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 3041
+ },
+ {
+  "pmcid": "10134881",
+  "old": "1.85",
+  "new": "0.07",
+  "left": [
+   "than",
+   "the",
+   "npsg",
+   "(",
+   "average"
+  ],
+  "right": [
+   "nm",
+   ")"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 3041
+ },
+ {
+  "pmcid": "10188297",
+  "old": "14",
+  "new": "0.14",
+  "left": [
+   "greater",
+   "than",
+   "or",
+   "equal",
+   "to"
+  ],
+  "right": [
+   "(",
+   "large",
+   ")",
+   "(",
+   "29"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 758
+ },
+ {
+  "pmcid": "10407945",
+  "old": "11",
+  "new": "1.1",
+  "left": [
+   "and",
+   "fixed",
+   "duration",
+   "mean",
+   ":"
+  ],
+  "right": [
+   ")",
+   ",",
+   "compared",
+   "to",
+   "participant"
+  ],
+  "in_abstract": true,
+  "pattern": "block",
+  "order": 91
+ },
+ {
+  "pmcid": "10600036",
+  "old": "77.1",
+  "new": "86.7",
+  "left": [
+   "risk",
+   "rises",
+   "from",
+   "48.7",
+   "to"
+  ],
+  "right": [
+   "%",
+   "of",
+   "cases",
+   "."
+  ],
+  "in_abstract": true,
+  "pattern": "block",
+  "order": 162
+ },
+ {
+  "pmcid": "10600443",
+  "old": "94",
+  "new": "59",
+  "left": [
+   "5",
+   "%",
+   ",",
+   "at",
+   "least"
+  ],
+  "right": [
+   "patients",
+   "per",
+   "randomization",
+   "group",
+   "will"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 1927
+ },
+ {
+  "pmcid": "10600443",
+  "old": "200",
+  "new": "140",
+  "left": [
+   "our",
+   "estimated",
+   "sample",
+   "size",
+   "is"
+  ],
+  "right": [
+   "cases",
+   ".",
+   "\u201d",
+   "the"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 1927
+ },
+ {
+  "pmcid": "11150541",
+  "old": "3.2",
+  "new": "2.3",
+  "left": [
+   "~",
+   "1.1",
+   "ga",
+   "(",
+   "~"
+  ],
+  "right": [
+   "ga",
+   "post",
+   "-",
+   "peak",
+   "aquifer"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 168
+ },
+ {
+  "pmcid": "11252378",
+  "old": "15",
+  "new": "25",
+  "left": [
+   "an",
+   "unforeseen",
+   "cascade",
+   "effect",
+   ","
+  ],
+  "right": [
+   "\u2013",
+   "20",
+   "years",
+   "after",
+   "the"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 730
+ },
+ {
+  "pmcid": "11252378",
+  "old": "20",
+  "new": "30",
+  "left": [
+   "cascade",
+   "effect",
+   ",",
+   "15",
+   "\u2013"
+  ],
+  "right": [
+   "years",
+   "after",
+   "the",
+   "opening",
+   "of"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 730
+ },
+ {
+  "pmcid": "11299431",
+  "old": "7.1",
+  "new": "7.6",
+  "left": [
+   "rate",
+   "was",
+   "very",
+   "low",
+   "("
+  ],
+  "right": [
+   "%",
+   ")",
+   ".",
+   "\u201d",
+   "the"
+  ],
+  "in_abstract": true,
+  "pattern": "block",
+  "order": 316
+ },
+ {
+  "pmcid": "11299431",
+  "old": "7.1",
+  "new": "7.6",
+  "left": [
+   "we",
+   "found",
+   "that",
+   "only"
+  ],
+  "right": [
+   "%",
+   "of",
+   "children",
+   "and",
+   "adolescents"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 708
+ },
+ {
+  "pmcid": "11299431",
+  "old": "7.1",
+  "new": "7.6",
+  "left": [
+   "rate",
+   "is",
+   "alarmingly",
+   "low",
+   "("
+  ],
+  "right": [
+   "%",
+   ")",
+   ".",
+   "\u201d",
+   "the"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 1060
+ },
+ {
+  "pmcid": "11382535",
+  "old": "104",
+  "new": "102",
+  "left": [
+   "immunohistochemical",
+   "staining",
+   "of"
+  ],
+  "right": [
+   "paired",
+   "nsclc",
+   "and",
+   "peritumoral",
+   "normal"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 259
+ },
+ {
+  "pmcid": "11382535",
+  "old": "104",
+  "new": "102",
+  "left": [
+   "in",
+   "total",
+   ","
+  ],
+  "right": [
+   "paired",
+   "nsclc",
+   "and",
+   "peritumoral",
+   "normal"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 838
+ },
+ {
+  "pmcid": "11382535",
+  "old": "104",
+  "new": "102",
+  "left": [
+   "kbtbd",
+   "7",
+   "expression",
+   "in"
+  ],
+  "right": [
+   "paired",
+   "nsclc",
+   "and",
+   "adjacent",
+   "non"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1358
+ },
+ {
+  "pmcid": "11382535",
+  "old": "827",
+  "new": "1299",
+  "left": [
+   "h",
+   "1299",
+   ",",
+   "and",
+   "hcc"
+  ],
+  "right": [
+   "cell",
+   "lines",
+   "compared",
+   "to",
+   "the"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1657
+ },
+ {
+  "pmcid": "5103198",
+  "old": "54000",
+  "new": "13600",
+  "left": [
+   "more",
+   "than"
+  ],
+  "right": [
+   "km",
+   "2",
+   "(",
+   "5",
+   "%"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 198
+ },
+ {
+  "pmcid": "5103198",
+  "old": "54000",
+  "new": "13600",
+  "left": [
+   "this",
+   "corresponds",
+   "to"
+  ],
+  "right": [
+   "km",
+   "2",
+   "habitat",
+   "oiled",
+   "out"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 587
+ },
+ {
+  "pmcid": "5103198",
+  "old": "941394",
+  "new": "518505",
+  "left": [
+   "2",
+   "habitat",
+   "oiled",
+   "out",
+   "of"
+  ],
+  "right": [
+   "km",
+   "2",
+   "total",
+   "habitat",
+   "available"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 587
+ },
+ {
+  "pmcid": "5430553",
+  "old": "457",
+  "new": "47",
+  "left": [
+   "spheroidally",
+   "shaped",
+   "with",
+   "28",
+   "\u2013"
+  ],
+  "right": [
+   "\u03bcm",
+   "diameter",
+   ",",
+   "and",
+   "15"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 213
+ },
+ {
+  "pmcid": "5506458",
+  "old": "97.1",
+  "new": "92.8",
+  "left": [
+   "achieved",
+   "with",
+   "a",
+   "sensitivity",
+   "of"
+  ],
+  "right": [
+   "%",
+   "and",
+   "a",
+   "specificity",
+   "of"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 2709
+ },
+ {
+  "pmcid": "5506458",
+  "old": "76.6",
+  "new": "74.5",
+  "left": [
+   "%",
+   "and",
+   "a",
+   "specificity",
+   "of"
+  ],
+  "right": [
+   "%",
+   "can",
+   "be",
+   "obtained",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 3083
+ },
+ {
+  "pmcid": "5506458",
+  "old": "82.8",
+  "new": "85.5",
+  "left": [
+   "%",
+   "accuracy",
+   ",",
+   "compared",
+   "to"
+  ],
+  "right": [
+   "%",
+   "when",
+   "applying",
+   "the",
+   "approach"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 3574
+ },
+ {
+  "pmcid": "5506458",
+  "old": "97.1",
+  "new": "92.8",
+  "left": [
+   "resulted",
+   "in",
+   "a",
+   "sensitivity",
+   "of"
+  ],
+  "right": [
+   "%",
+   "and",
+   "a",
+   "specificity",
+   "of"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 4082
+ },
+ {
+  "pmcid": "6257331",
+  "old": "11",
+  "new": "27",
+  "left": [
+   "1.41",
+   ")",
+   ",",
+   "about",
+   "a"
+  ],
+  "right": [
+   "%",
+   "increase",
+   "over",
+   "8",
+   "weeks"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 344
+ },
+ {
+  "pmcid": "6257331",
+  "old": "11",
+  "new": "27",
+  "left": [
+   "11.04",
+   "points",
+   ",",
+   "or",
+   "about"
+  ],
+  "right": [
+   "%",
+   ",",
+   "over",
+   "the",
+   "course"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1314
+ },
+ {
+  "pmcid": "6682413",
+  "old": "7.1",
+  "new": "8",
+  "left": [
+   "accuracy",
+   "rate",
+   "of",
+   "sp",
+   "was"
+  ],
+  "right": [
+   "%",
+   "."
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 231
+ },
+ {
+  "pmcid": "6682413",
+  "old": "7.1",
+  "new": "8",
+  "left": [
+   "accuracy",
+   "of",
+   "sp",
+   "falls",
+   "to"
+  ],
+  "right": [
+   "%",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 360
+ },
+ {
+  "pmcid": "7060225",
+  "old": "10",
+  "new": "8.1",
+  "left": [
+   "between",
+   "2015",
+   "and",
+   "2018",
+   "was"
+  ],
+  "right": [
+   "%",
+   "of",
+   "the",
+   "wetland",
+   "\u2019"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 256
+ },
+ {
+  "pmcid": "7060225",
+  "old": "2016",
+  "new": "2070",
+  "left": [
+   "\u2013",
+   "35",
+   "%",
+   "c",
+   ";"
+  ],
+  "right": [
+   "cal",
+   "yrs",
+   "bp",
+   ")",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 943
+ },
+ {
+  "pmcid": "7060225",
+  "old": "69",
+  "new": "10",
+  "left": [
+   "table",
+   "2",
+   "and",
+   "range",
+   "from"
+  ],
+  "right": [
+   "kg",
+   "c",
+   "m",
+   "-",
+   "2"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1323
+ },
+ {
+  "pmcid": "7060225",
+  "old": "210",
+  "new": "24",
+  "left": [
+   "c",
+   "m",
+   "-",
+   "2",
+   "to"
+  ],
+  "right": [
+   "kg",
+   "c",
+   "m",
+   "-",
+   "2"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1323
+ },
+ {
+  "pmcid": "7060225",
+  "old": "33",
+  "new": "11",
+  "left": [
+   "2",
+   "for",
+   "transect",
+   "a",
+   "and"
+  ],
+  "right": [
+   "kg",
+   "to",
+   "160",
+   "kg",
+   "c"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1323
+ },
+ {
+  "pmcid": "7060225",
+  "old": "160",
+  "new": "20",
+  "left": [
+   "a",
+   "and",
+   "33",
+   "kg",
+   "to"
+  ],
+  "right": [
+   "kg",
+   "c",
+   "m",
+   "-",
+   "2"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1323
+ },
+ {
+  "pmcid": "7060225",
+  "old": "263",
+  "new": "39.5",
+  "left": [
+   "highest",
+   "in",
+   "cell",
+   "9",
+   "("
+  ],
+  "right": [
+   "g",
+   "c",
+   "m",
+   "-",
+   "2"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 2378
+ },
+ {
+  "pmcid": "7060225",
+  "old": "53",
+  "new": "6.9",
+  "left": [
+   "and",
+   "drops",
+   "steadily",
+   "landward",
+   "to"
+  ],
+  "right": [
+   "g",
+   "c",
+   "m",
+   "-",
+   "2"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 2378
+ },
+ {
+  "pmcid": "7060225",
+  "old": "76",
+  "new": "5.7",
+  "left": [
+   "wetlands",
+   "of",
+   "transect",
+   "a",
+   ":"
+  ],
+  "right": [
+   "g",
+   "c",
+   "m",
+   "-",
+   "2"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 2378
+ },
+ {
+  "pmcid": "7060225",
+  "old": "55",
+  "new": "9.4",
+  "left": [
+   "1",
+   "for",
+   "cell",
+   "1",
+   "and"
+  ],
+  "right": [
+   "g",
+   "c",
+   "m",
+   "-",
+   "2"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 2378
+ },
+ {
+  "pmcid": "7060225",
+  "old": "13",
+  "new": "6",
+  "left": [
+   "summer",
+   "of",
+   "2017",
+   "through",
+   "october"
+  ],
+  "right": [
+   ",",
+   "2017",
+   ",",
+   "when",
+   "the"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 3637
+ },
+ {
+  "pmcid": "7060225",
+  "old": "13",
+  "new": "6",
+  "left": [
+   "when",
+   "erosion",
+   "ceased",
+   "after",
+   "october"
+  ],
+  "right": [
+   ",",
+   "2017",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 3637
+ },
+ {
+  "pmcid": "7060225",
+  "old": "0.0067",
+  "new": "0.93",
+  "left": [
+   "between",
+   "2015",
+   "and",
+   "2018",
+   "was"
+  ],
+  "right": [
+   "mg",
+   "c",
+   ",",
+   "a",
+   "0.13"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 6627
+ },
+ {
+  "pmcid": "7060225",
+  "old": "5.05",
+  "new": "725",
+  "left": [
+   "the",
+   "original",
+   "carbon",
+   "stock",
+   "of"
+  ],
+  "right": [
+   "mg",
+   "c",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 6627
+ },
+ {
+  "pmcid": "7060225",
+  "old": "10",
+  "new": "12",
+  "left": [
+   "in",
+   "total",
+   ","
+  ],
+  "right": [
+   "%",
+   "of",
+   "the",
+   "original",
+   "carbon"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 6896
+ },
+ {
+  "pmcid": "7060225",
+  "old": "205",
+  "new": "353",
+  "left": [
+   "need",
+   "to",
+   "remain",
+   "undisturbed",
+   "for"
+  ],
+  "right": [
+   "years",
+   "to",
+   "replace",
+   "the",
+   "carbon"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 6896
+ },
+ {
+  "pmcid": "7060225",
+  "old": "10",
+  "new": "11",
+  "left": [
+   "2",
+   "of",
+   "wetland",
+   "loss",
+   "exported"
+  ],
+  "right": [
+   "%",
+   "of",
+   "the",
+   "original",
+   "carbon"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 7842
+ },
+ {
+  "pmcid": "7060225",
+  "old": "10",
+  "new": "8",
+  "left": [],
+  "right": [
+   "%",
+   "of",
+   "the",
+   "original",
+   "carbon"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 8094
+ },
+ {
+  "pmcid": "7060255",
+  "old": "2.14",
+  "new": "1.73",
+  "left": [
+   "odds",
+   "ratio",
+   ",",
+   "or",
+   "="
+  ],
+  "right": [
+   ",",
+   "p",
+   "=",
+   "0.007",
+   ")"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 163
+ },
+ {
+  "pmcid": "7060255",
+  "old": "0.007",
+  "new": "0.033",
+  "left": [
+   "=",
+   "2.14",
+   ",",
+   "p",
+   "="
+  ],
+  "right": [
+   ")",
+   ",",
+   "no",
+   "spiculated",
+   "/"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 163
+ },
+ {
+  "pmcid": "7060255",
+  "old": "1.93",
+  "new": "2.09",
+  "left": [
+   "angular",
+   "margin",
+   "(",
+   "or",
+   "="
+  ],
+  "right": [
+   ",",
+   "p",
+   "=",
+   "0.035",
+   ")"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 163
+ },
+ {
+  "pmcid": "7060255",
+  "old": "0.035",
+  "new": "0.01",
+  "left": [
+   "=",
+   "1.93",
+   ",",
+   "p",
+   "="
+  ],
+  "right": [
+   ")",
+   ",",
+   "posterior",
+   "acoustic",
+   "enhancement"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 163
+ },
+ {
+  "pmcid": "7060255",
+  "old": "2.14",
+  "new": "2.09",
+  "left": [
+   "acoustic",
+   "enhancement",
+   "(",
+   "or",
+   "="
+  ],
+  "right": [
+   ",",
+   "p",
+   "=",
+   "0.004",
+   ")"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 163
+ },
+ {
+  "pmcid": "7060255",
+  "old": "2.10",
+  "new": "2.11",
+  "left": [
+   "no",
+   "calcifications",
+   "(",
+   "or",
+   "="
+  ],
+  "right": [
+   ",",
+   "p",
+   "=",
+   "0.008",
+   ")"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 163
+ },
+ {
+  "pmcid": "7060255",
+  "old": "0.008",
+  "new": "0.005",
+  "left": [
+   "=",
+   "2.10",
+   ",",
+   "p",
+   "="
+  ],
+  "right": [
+   ")",
+   "."
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 163
+ },
+ {
+  "pmcid": "7060307",
+  "old": "020093.1",
+  "new": "030093.1",
+  "left": [
+   "_",
+   "b",
+   "0",
+   "(",
+   "cp"
+  ],
+  "right": [
+   ")",
+   "and",
+   "a",
+   "collection",
+   "of"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 223
+ },
+ {
+  "pmcid": "7060307",
+  "old": "253",
+  "new": "51",
+  "left": [
+   "cluster",
+   "-",
+   "specific",
+   "substitution",
+   "a"
+  ],
+  "right": [
+   "s",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 635
+ },
+ {
+  "pmcid": "7060307",
+  "old": "253",
+  "new": "51",
+  "left": [
+   "the",
+   "amino",
+   "acid",
+   "substitution",
+   "a"
+  ],
+  "right": [
+   "s",
+   "in",
+   "the",
+   "appropriate",
+   "protein"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 896
+ },
+ {
+  "pmcid": "7067876",
+  "old": "231140",
+  "new": "231136",
+  "left": [
+   "and",
+   "a",
+   "gridded",
+   "surface",
+   "revealed"
+  ],
+  "right": [
+   "t",
+   "of",
+   "sponges",
+   "in",
+   "the"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 167
+ },
+ {
+  "pmcid": "7067876",
+  "old": "65",
+  "new": "42",
+  "left": [
+   "in",
+   "the",
+   "area",
+   ".",
+   "about"
+  ],
+  "right": [
+   "%",
+   "of",
+   "that",
+   "biomass",
+   "was"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 167
+ },
+ {
+  "pmcid": "7195361",
+  "old": "0.006",
+  "new": "0.02",
+  "left": [
+   "were",
+   "present",
+   "(",
+   "p",
+   "="
+  ],
+  "right": [
+   ")",
+   "."
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 388
+ },
+ {
+  "pmcid": "7195361",
+  "old": "18",
+  "new": "14",
+  "left": [
+   "cancer",
+   "which",
+   "was",
+   "present",
+   "in"
+  ],
+  "right": [
+   "cases",
+   "(",
+   "75",
+   "%",
+   ")"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 943
+ },
+ {
+  "pmcid": "7195361",
+  "old": "75",
+  "new": "58",
+  "left": [
+   "present",
+   "in",
+   "18",
+   "cases",
+   "("
+  ],
+  "right": [
+   "%",
+   ")",
+   ".",
+   "in",
+   "14"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 943
+ },
+ {
+  "pmcid": "7195361",
+  "old": "64",
+  "new": "82",
+  "left": [
+   ")",
+   ".",
+   "in",
+   "14",
+   "("
+  ],
+  "right": [
+   "%",
+   ")",
+   "and",
+   "10",
+   "("
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 943
+ },
+ {
+  "pmcid": "7195361",
+  "old": "10",
+  "new": "7",
+  "left": [
+   "(",
+   "64",
+   "%",
+   ")",
+   "and"
+  ],
+  "right": [
+   "(",
+   "100",
+   "%",
+   ")",
+   "cases"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 943
+ },
+ {
+  "pmcid": "7195361",
+  "old": "12",
+  "new": "13",
+  "left": [
+   "surgery",
+   "and",
+   "3",
+   "out",
+   "of"
+  ],
+  "right": [
+   "(",
+   "25",
+   "%",
+   ")",
+   "on"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1863
+ },
+ {
+  "pmcid": "7195361",
+  "old": "25",
+  "new": "23",
+  "left": [
+   "3",
+   "out",
+   "of",
+   "12",
+   "("
+  ],
+  "right": [
+   "%",
+   ")",
+   "on",
+   "day",
+   "7"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1863
+ },
+ {
+  "pmcid": "7195361",
+  "old": "0.006",
+  "new": "0.02",
+  "left": [
+   "exact",
+   "test",
+   ",",
+   "p",
+   "="
+  ],
+  "right": [
+   ")",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 3369
+ },
+ {
+  "pmcid": "7234806",
+  "old": "1.3",
+  "new": "6.3",
+  "left": [
+   "physical",
+   "activity",
+   "[",
+   "aor",
+   "="
+  ],
+  "right": [
+   ",",
+   "95",
+   "%",
+   "ci",
+   "("
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 281
+ },
+ {
+  "pmcid": "7485002",
+  "old": "0.011",
+  "new": "0.11",
+  "left": [
+   "limb",
+   "(",
+   "smd",
+   "=",
+   "-"
+  ],
+  "right": [
+   ",",
+   "95",
+   "%",
+   "ci",
+   "-"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 480
+ },
+ {
+  "pmcid": "7485002",
+  "old": "23",
+  "new": "29",
+  "left": [
+   "365",
+   "articles",
+   ",",
+   "of",
+   "which"
+  ],
+  "right": [
+   "were",
+   "considered",
+   "eligible",
+   ".",
+   "of"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1412
+ },
+ {
+  "pmcid": "7485002",
+  "old": "10",
+  "new": "17",
+  "left": [
+   "eligible",
+   ".",
+   "of",
+   "these",
+   ","
+  ],
+  "right": [
+   "studies",
+   "were",
+   "excluded",
+   "as",
+   "they"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1412
+ },
+ {
+  "pmcid": "8633345",
+  "old": "356",
+  "new": "536",
+  "left": [
+   "znf"
+  ],
+  "right": [],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1283
+ },
+ {
+  "pmcid": "8636466",
+  "old": "73000",
+  "new": "51000",
+  "left": [
+   "inventories",
+   "and",
+   "this",
+   "contains",
+   ">"
+  ],
+  "right": [
+   "rgs",
+   ".",
+   "using",
+   "the",
+   "rgdb"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 168
+ },
+ {
+  "pmcid": "8636466",
+  "old": "83.72",
+  "new": "62.02",
+  "left": [
+   "volume",
+   "equivalent",
+   "and",
+   "this",
+   "is"
+  ],
+  "right": [
+   "\u00b1",
+   "16.74",
+   "gt",
+   ".",
+   "excluding"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 168
+ },
+ {
+  "pmcid": "8636466",
+  "old": "16.74",
+  "new": "12.40",
+  "left": [
+   "and",
+   "this",
+   "is",
+   "83.72",
+   "\u00b1"
+  ],
+  "right": [
+   "gt",
+   ".",
+   "excluding",
+   "the",
+   "antarctic"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 168
+ },
+ {
+  "pmcid": "8636466",
+  "old": "456",
+  "new": "618",
+  "left": [
+   "equivalent",
+   "ratio",
+   "of",
+   "1",
+   ":"
+  ],
+  "right": [
+   "."
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 168
+ },
+ {
+  "pmcid": "8636466",
+  "old": "73096",
+  "new": "51422",
+  "left": [
+   "the",
+   "rgdb",
+   "presented",
+   "here",
+   "contains"
+  ],
+  "right": [
+   "rgs",
+   "(",
+   "intact",
+   "=",
+   "39,321"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "39321",
+  "new": "27783",
+  "left": [
+   "73,096",
+   "rgs",
+   "(",
+   "intact",
+   "="
+  ],
+  "right": [
+   ",",
+   "relict",
+   "=",
+   "33,724",
+   ")"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "33724",
+  "new": "23588",
+  "left": [
+   "=",
+   "39,321",
+   ",",
+   "relict",
+   "="
+  ],
+  "right": [
+   ")",
+   "covering",
+   "an",
+   "estimated",
+   "area"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "8880",
+  "new": "6300",
+  "left": [
+   "an",
+   "estimated",
+   "area",
+   "of",
+   "~"
+  ],
+  "right": [
+   "km",
+   "2",
+   ".",
+   "from",
+   "this"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "93",
+  "new": "69",
+  "left": [
+   "total",
+   "ice",
+   "volume",
+   "of",
+   "~"
+  ],
+  "right": [
+   "gt",
+   "assuming",
+   "50",
+   "%",
+   "ice"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "66.97",
+  "new": "49.61",
+  "left": [
+   "water",
+   "volume",
+   "equivalent",
+   "of",
+   "between"
+  ],
+  "right": [
+   "and",
+   "100.46",
+   "gt",
+   ",",
+   "equivalent"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "100.46",
+  "new": "74.42",
+  "left": [
+   "equivalent",
+   "of",
+   "between",
+   "66.97",
+   "and"
+  ],
+  "right": [
+   "gt",
+   ",",
+   "equivalent",
+   "to",
+   "~"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "68",
+  "new": "54",
+  "left": [
+   "gt",
+   ",",
+   "equivalent",
+   "to",
+   "~"
+  ],
+  "right": [
+   "\u2013",
+   "102",
+   "trillion",
+   "litres",
+   "("
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "102",
+  "new": "81",
+  "left": [
+   "equivalent",
+   "to",
+   "~",
+   "68",
+   "\u2013"
+  ],
+  "right": [
+   "trillion",
+   "litres",
+   "(",
+   "table",
+   "1"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "32.84",
+  "new": "11.14",
+  "left": [
+   ".",
+   ",",
+   "south",
+   "america",
+   "="
+  ],
+  "right": [
+   "\u00b1",
+   "6.57",
+   "gt",
+   ")",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "6.57",
+  "new": "2.23",
+  "left": [
+   "south",
+   "america",
+   "=",
+   "32.84",
+   "\u00b1"
+  ],
+  "right": [
+   "gt",
+   ")",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1310
+ },
+ {
+  "pmcid": "8636466",
+  "old": "1649",
+  "new": "2226",
+  "left": [
+   "estimated",
+   "to",
+   "be",
+   "1",
+   ":"
+  ],
+  "right": [
+   "(",
+   "table",
+   "2",
+   ")",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 3547
+ },
+ {
+  "pmcid": "8636466",
+  "old": "1649",
+  "new": "2226",
+  "left": [
+   "contain",
+   "a",
+   "store",
+   "of",
+   "water"
+  ],
+  "right": [
+   "larger",
+   "than",
+   "that",
+   "of",
+   "rgs"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 3547
+ },
+ {
+  "pmcid": "8636466",
+  "old": "1098",
+  "new": "1482",
+  "left": [
+   "volume",
+   "equivalence",
+   "is",
+   "1",
+   ":"
+  ],
+  "right": [
+   ".",
+   "for",
+   "completeness",
+   "we",
+   "also"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 4007
+ },
+ {
+  "pmcid": "8636466",
+  "old": "456",
+  "new": "618",
+  "left": [
+   "equivalence",
+   "globally",
+   "is",
+   "1",
+   ":"
+  ],
+  "right": [
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 4007
+ },
+ {
+  "pmcid": "8636466",
+  "old": "83.72",
+  "new": "62.02",
+  "left": [
+   "potentially",
+   "significant",
+   "hydrological",
+   "value",
+   "("
+  ],
+  "right": [
+   "\u00b1",
+   "16.74",
+   "gt",
+   ")",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 5206
+ },
+ {
+  "pmcid": "8636466",
+  "old": "16.74",
+  "new": "12.40",
+  "left": [
+   "hydrological",
+   "value",
+   "(",
+   "83.72",
+   "\u00b1"
+  ],
+  "right": [
+   "gt",
+   ")",
+   "."
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 5206
+ },
+ {
+  "pmcid": "8906508",
+  "old": "398",
+  "new": "243",
+  "left": [
+   "an",
+   "independent",
+   "cohort",
+   "of"
+  ],
+  "right": [
+   "patients",
+   "enrolled",
+   "at",
+   "three",
+   "different"
+  ],
+  "in_abstract": true,
+  "pattern": "block",
+  "order": 1093
+ },
+ {
+  "pmcid": "8906508",
+  "old": "398",
+  "new": "243",
+  "left": [
+   "a",
+   "validation",
+   "cohort",
+   ",",
+   "comprised"
+  ],
+  "right": [
+   "patients",
+   "with",
+   "the",
+   "same",
+   "inclusion"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 1484
+ },
+ {
+  "pmcid": "9210944",
+  "old": "3",
+  "new": "20",
+  "left": [
+   "reserved",
+   ".",
+   "accessed",
+   "(",
+   "december"
+  ],
+  "right": [
+   ",",
+   "2020",
+   ")",
+   ".",
+   "to"
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 792
+ },
+ {
+  "pmcid": "9436355",
+  "old": "212805",
+  "new": "213966",
+  "left": [
+   "design",
+   "and",
+   "data",
+   "that",
+   "feature"
+  ],
+  "right": [
+   "candidates",
+   "across",
+   "22,473",
+   "jurisdictions",
+   "."
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 759
+ },
+ {
+  "pmcid": "9436355",
+  "old": "22473",
+  "new": "22519",
+  "left": [
+   "that",
+   "feature",
+   "212,805",
+   "candidates",
+   "across"
+  ],
+  "right": [
+   "jurisdictions",
+   ".",
+   ".",
+   ".",
+   "."
+  ],
+  "in_abstract": true,
+  "pattern": "quoted_old_new",
+  "order": 759
+ },
+ {
+  "pmcid": "9436355",
+  "old": "212805",
+  "new": "213966",
+  "left": [
+   "local",
+   "election",
+   "data",
+   "that",
+   "feature"
+  ],
+  "right": [
+   "candidates",
+   "across",
+   "22,473",
+   "jurisdictions"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1063
+ },
+ {
+  "pmcid": "9436355",
+  "old": "22473",
+  "new": "22519",
+  "left": [
+   "that",
+   "feature",
+   "212,805",
+   "candidates",
+   "across"
+  ],
+  "right": [
+   "jurisdictions"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1063
+ },
+ {
+  "pmcid": "9436355",
+  "old": "23466",
+  "new": "24470",
+  "left": [
+   "state",
+   "legislative",
+   "elections",
+   "nationwide",
+   ","
+  ],
+  "right": [
+   "local",
+   "elections",
+   "from",
+   "california",
+   "cities"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1344
+ },
+ {
+  "pmcid": "9436355",
+  "old": "9132",
+  "new": "9130",
+  "left": [
+   "cities",
+   "and",
+   "counties",
+   ",",
+   "and"
+  ],
+  "right": [
+   "mayoral",
+   "elections",
+   "across",
+   "the",
+   "country"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1344
+ },
+ {
+  "pmcid": "9436355",
+  "old": "212805",
+  "new": "213966",
+  "left": [
+   "these",
+   "sources",
+   "of",
+   "data",
+   "encompass"
+  ],
+  "right": [
+   "candidates",
+   "across",
+   "22,473",
+   "jurisdictions",
+   "between"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1764
+ },
+ {
+  "pmcid": "9436355",
+  "old": "22473",
+  "new": "22519",
+  "left": [
+   "data",
+   "encompass",
+   "212,805",
+   "candidates",
+   "across"
+  ],
+  "right": [
+   "jurisdictions",
+   "between",
+   "1950",
+   "and",
+   "2018"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 1764
+ },
+ {
+  "pmcid": "9436355",
+  "old": "14",
+  "new": "13",
+  "left": [
+   "of",
+   "this",
+   "effect",
+   "varies",
+   "between"
+  ],
+  "right": [
+   "percentage",
+   "points",
+   "(",
+   "in",
+   "california"
+  ],
+  "in_abstract": false,
+  "pattern": "quoted_old_new",
+  "order": 2068
+ },
+ {
+  "pmcid": "9624386",
+  "old": "77.8",
+  "new": "73.6",
+  "left": [
+   "final",
+   "n",
+   "=",
+   "37,207",
+   "("
+  ],
+  "right": [
+   "%",
+   "women",
+   ",",
+   "mage",
+   "="
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 4964
+ },
+ {
+  "pmcid": "9624386",
+  "old": "36.71",
+  "new": "36.72",
+  "left": [
+   "%",
+   "women",
+   ",",
+   "mage",
+   "="
+  ],
+  "right": [
+   ",",
+   "sd",
+   "=",
+   "14.79",
+   ")"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 4964
+ },
+ {
+  "pmcid": "9624386",
+  "old": "14.79",
+  "new": "14.43",
+  "left": [
+   "=",
+   "36.71",
+   ",",
+   "sd",
+   "="
+  ],
+  "right": [
+   ")",
+   "were",
+   "retained",
+   "for",
+   "analysis"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 4964
+ },
+ {
+  "pmcid": "9624386",
+  "old": "2931.54",
+  "new": "8.63",
+  "left": [
+   "1,149",
+   ",",
+   "036",
+   ")",
+   "="
+  ],
+  "right": [
+   ",",
+   "p",
+   "<",
+   "0.01",
+   ";"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "9819.70",
+  "new": "27.58",
+  "left": [
+   "1,522",
+   ",",
+   "232",
+   ")",
+   "="
+  ],
+  "right": [
+   ",",
+   "p",
+   "<",
+   "0.01",
+   ","
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.001",
+  "left": [
+   "=",
+   "9,819.70",
+   ",",
+   "p",
+   "<"
+  ],
+  "right": [
+   ",",
+   "men",
+   "f",
+   "1,149",
+   ","
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "1054.81",
+  "new": "9.47",
+  "left": [
+   "1,149",
+   ",",
+   "036",
+   ")",
+   "="
+  ],
+  "right": [
+   ",",
+   "p",
+   "<",
+   "0.01",
+   ","
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.001",
+  "left": [
+   "=",
+   "1054.81",
+   ",",
+   "p",
+   "<"
+  ],
+  "right": [
+   ",",
+   "see",
+   "for",
+   "all",
+   "means"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "296.81",
+  "new": "71.87",
+  "left": [
+   "3,131",
+   ",",
+   "242",
+   ")",
+   "="
+  ],
+  "right": [
+   ",",
+   "p",
+   "<",
+   "0.01",
+   "with"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.001",
+  "left": [
+   "=",
+   "296.81",
+   ",",
+   "p",
+   "<"
+  ],
+  "right": [
+   "with",
+   "m",
+   "=",
+   "2.46",
+   ","
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "2.46",
+  "new": "2.35",
+  "left": [
+   "<",
+   "0.01",
+   "with",
+   "m",
+   "="
+  ],
+  "right": [
+   ",",
+   "sd",
+   "=",
+   "1.56",
+   "for"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "1.56",
+  "new": "1.48",
+  "left": [
+   "=",
+   "2.46",
+   ",",
+   "sd",
+   "="
+  ],
+  "right": [
+   "for",
+   "women",
+   "who",
+   "did",
+   "not"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "3.94",
+  "new": "3.89",
+  "left": [
+   "lose",
+   "income",
+   "and",
+   "m",
+   "="
+  ],
+  "right": [
+   ",",
+   "sd",
+   "=",
+   "1.76",
+   "for"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "1.76",
+  "new": "1.74",
+  "left": [
+   "=",
+   "3.94",
+   ",",
+   "sd",
+   "="
+  ],
+  "right": [
+   "for",
+   "women",
+   "who",
+   "lost",
+   "income"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "296.81",
+  "new": "45.05",
+  "left": [
+   "3,131",
+   ",",
+   "242",
+   ")",
+   "="
+  ],
+  "right": [
+   ",",
+   "p",
+   "<",
+   "0.01",
+   "with"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "2.46",
+  "new": "2.38",
+  "left": [
+   "<",
+   "0.01",
+   "with",
+   "m",
+   "="
+  ],
+  "right": [
+   ",",
+   "sd",
+   "=",
+   "1.58",
+   "for"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "1.58",
+  "new": "1.53",
+  "left": [
+   "=",
+   "2.46",
+   ",",
+   "sd",
+   "="
+  ],
+  "right": [
+   "for",
+   "men",
+   "who",
+   "did",
+   "not"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "4.04",
+  "new": "3.95",
+  "left": [
+   "lose",
+   "income",
+   "and",
+   "m",
+   "="
+  ],
+  "right": [
+   ",",
+   "sd",
+   "=",
+   "1.79",
+   "for"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "1.79",
+  "new": "1.74",
+  "left": [
+   "=",
+   "4.04",
+   ",",
+   "sd",
+   "="
+  ],
+  "right": [
+   "for",
+   "men",
+   "who",
+   "lost",
+   "income"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 5287
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.54",
+  "left": [
+   "and",
+   "men",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ".",
+   "covid",
+   "-",
+   "19"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 7296
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.05",
+  "left": [
+   "among",
+   "women",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ".",
+   "for",
+   "men",
+   ","
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 7296
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.05",
+  "left": [
+   "healthier",
+   "foods",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ".",
+   "\u201d",
+   "the"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 7296
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.001",
+  "left": [
+   "and",
+   "men",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ".",
+   "however",
+   ",",
+   "staying"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 9012
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.05",
+  "left": [
+   "in",
+   "women",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ".",
+   "the",
+   "closure",
+   "of"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 10453
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.001",
+  "left": [
+   "and",
+   "women",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ".",
+   "employment",
+   "status",
+   "was"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 11487
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.05",
+  "left": [
+   "and",
+   "women",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   "and",
+   "positively",
+   "related",
+   "to"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 11487
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.05",
+  "left": [
+   "healthier",
+   "foods",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ",",
+   "and",
+   "negatively",
+   "related"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 11487
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.05",
+  "left": [
+   "food",
+   "planning",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ".",
+   "struggling",
+   "to",
+   "have"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 11487
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.001",
+  "left": [
+   "and",
+   "men",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ",",
+   "an",
+   "increase",
+   "in"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 11487
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.05",
+  "left": [
+   "healthier",
+   "foods",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ".",
+   "the",
+   "number",
+   "of"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 11487
+ },
+ {
+  "pmcid": "9624386",
+  "old": "0.01",
+  "new": "0.001",
+  "left": [
+   "healthier",
+   "foods",
+   "(",
+   "p",
+   "<"
+  ],
+  "right": [
+   ")",
+   ",",
+   "and",
+   "positively",
+   "associated"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 11487
+ },
+ {
+  "pmcid": "9624386",
+  "old": "22",
+  "new": "23",
+  "left": [
+   "when",
+   "working",
+   "from",
+   "home",
+   "("
+  ],
+  "right": [
+   ")",
+   ".",
+   "we",
+   "also",
+   "observed"
+  ],
+  "in_abstract": false,
+  "pattern": "block",
+  "order": 15088
+ }
+]
